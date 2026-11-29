@@ -6,3 +6,5 @@ __pycache__/
 .pytest_cache/
 *.mp3
 *.wav
+build/
+dist/
